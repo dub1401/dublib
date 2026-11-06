@@ -46,7 +46,7 @@ def generate_message(text: str, message_type: MessageType | None = None, origin:
 	message: str = f"{type_part}{separator}{origin_part}"
 
 	if message:
-		if message_type: message = escape(f"[{message}]")
+		if message_type or origin: message = escape(f"[{message}]")
 		text = f" {text}"
 
 	message += text

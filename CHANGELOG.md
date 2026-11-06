@@ -20,6 +20,7 @@ For visual categorization of changes emojis are used in accordance with [gitmoji
 ### 🐛 Fixed
 #### cli.messages
 - All message escaped instead only message type.
+- Origin without square brackets if no message type. 
 #### cli.text_styler
 - Table rendered only for 80 characters in width.
 #### functions
