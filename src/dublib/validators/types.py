@@ -6,6 +6,7 @@ from typing import Any, SupportsFloat, SupportsIndex, SupportsInt, override
 
 import dateparser
 import validators
+from iso639 import Language, LanguageNotFoundError
 from packaging import specifiers, version
 from pathvalidate import is_valid_filepath
 
@@ -842,14 +843,11 @@ class LanguageCode(BaseValidator[str]):
 		if not isinstance(value, str):
 			return False
 
-		if all((
-			len(value) == 3,
-			value.isalpha(),
-			value.islower(),
-		)):
+		try:
+			Language.from_part3(value)
 			return True
-
-		return False
+		except LanguageNotFoundError:
+			return False
 
 class Path(BaseValidator[PathlibPath]):
 	"""Validator: path."""
