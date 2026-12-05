@@ -34,7 +34,7 @@ class BaseValidator[T](ABC):
 
 		return core_schema.no_info_wrap_validator_function(
 			cls.__pydantic_validate,
-			handler(str),
+			handler(Any),
 			serialization = core_schema.plain_serializer_function_ser_schema(
 				cls._serialize,
 				info_arg = False,

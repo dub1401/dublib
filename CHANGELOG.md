@@ -14,6 +14,9 @@ For visual categorization of changes emojis are used in accordance with [gitmoji
 - Use [python-iso639](https://github.com/jacksonllee/iso639) package to validate `LanguageCode`.
 - Python 3.15 support.
 
+### 🐛 Fixed
+- Non `str` types validation.
+
 ## [0.33.3] - 2026-11-06
 
 ### ✨ Added
