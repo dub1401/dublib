@@ -13,7 +13,7 @@ _BASE_TYPES = (int | bool | float | str | type(None))
 class BaseValidator[T](ABC):
 	"""Base string validator."""
 
-	_JSON_ADAPTER: TypeAdapter[JsonValue] = TypeAdapter(JsonValue)
+	_JSON_ADAPTER: TypeAdapter = TypeAdapter(JsonValue)
 
 	#==========================================================================================#
 	# >>>>> PYDANTIC INTERACTIONS <<<<< #

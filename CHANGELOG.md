@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 For visual categorization of changes emojis are used in accordance with [gitmoji](https://gitmoji.dev).
 
-## [0.33.4]
+## [0.33.4] - 2026-12-05
 
 ### ✨ Added
 #### validators
@@ -15,6 +15,7 @@ For visual categorization of changes emojis are used in accordance with [gitmoji
 - Python 3.15 support.
 
 ### 🐛 Fixed
+#### validators
 - Non `str` types validation.
 
 ## [0.33.3] - 2026-11-06
