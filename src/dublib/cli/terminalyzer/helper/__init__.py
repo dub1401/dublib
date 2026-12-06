@@ -1,6 +1,7 @@
 from collections.abc import Sequence
 from typing import TYPE_CHECKING, cast
 
+from rich.markup import escape
 from rich.table import Table
 
 from ...text_styler import TextStyler
@@ -93,18 +94,18 @@ class Helper:
 
 		if isinstance(parameter, Argument):
 			typer = f"<{parameter.type.value.__name__}>" if self.options.typing else ""
-			return f"[argument{typer}]"
+			label = f"[argument{typer}]"
 
 		if isinstance(parameter, Flag):
 			naming = self.__build_parameter_naming(parameter.name, parameter.aliases)
-			return f"[flag {naming}]"
+			label = f"[flag {naming}]"
 
 		if isinstance(parameter, Key):
 			typer = f"<{parameter.type.value.__name__}>" if self.options.typing else ""
 			naming = self.__build_parameter_naming(parameter.name, parameter.aliases)
-			return f"[key{typer} {naming}]"
+			label = f"[key{typer} {naming}]"
 
-		raise TypeError(f"Unsupported parameter object: {type(parameter)}.")
+		return escape(label)
 
 	def __build_parameter_naming(self, name: str, aliases: list[str]) -> str:
 		"""

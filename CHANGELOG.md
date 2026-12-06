@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 For visual categorization of changes emojis are used in accordance with [gitmoji](https://gitmoji.dev).
 
+## [0.33.5]
+
+### 🐛 Fixed
+#### cli.terminalyzer
+- Commands info labels parsed as Rich styles.
+
 ## [0.33.4] - 2026-12-05
 
 ### ✨ Added
